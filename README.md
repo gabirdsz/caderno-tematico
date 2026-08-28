@@ -16,7 +16,8 @@ O NotebookLM é uma ferramenta de IA do Google que permite adicionar fontes como
 # 📚 Mini Guia de Estudos
 
 ## Conclusão
-Nascido na Alemanha, Albert Einstein revolucionou a física com a Teoria da Relatividade e o efeito fotoelétrico, que hoje servem de base para lasers e telas de LCD. Como pacifista, ele fugiu do nazismo em 1933, ajudou a salvar a vida de mais de mil cientistas refugiados e lutou ativamente pelo controle de armas nucleares.
+Nascido na Alemanha, Albert Einstein revolucionou a física com a Teoria da Relatividade e o efeito fotoelétrico, que hoje servem de base para lasers e telas de LCD. Como pacifista, ele fugiu do nazismo em 1933, usou seu prestígio internacional para ajudar a salvar a vida de mais de mil cientistas refugiados e lutou ativamente pelo controle de armas nucleares. Einstein não acreditava em um Deus que interfere em nossas vidas, para ele, o divino era a própria natureza e a harmonia perfeita do universo.
+
 
 ![Imagem Albert Einstein](https://s1.static.brasilescola.uol.com.br/be/e/albert-einstein-1.jpg)
 
